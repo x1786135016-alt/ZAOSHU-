@@ -1,0 +1,9 @@
+* text=auto
+*.png binary
+*.ico binary
+*.md text eol=lf
+*.rs text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.rc text eol=lf
+*.ps1 text eol=crlf

@@ -1,0 +1,18 @@
+# Portable downloads, local release tooling and generated files
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.dxbc
+*.zip
+/.publish/
+/build-support/
+/src/target/
+/target/
+/.vs/
+/.vscode/
+/.idea/
+/.env*
+Thumbs.db
+Desktop.ini
