@@ -1,15 +1,16 @@
-光阶 HDR · LightstepHDR
+# 光阶 HDR · LightstepHDR
+
 在 Windows 11 开启 HDR 后，调整桌面上 SDR 内容的 Gamma 曲线和参考白亮度。中文面板可以对比不同曲线在同一灰阶下的相对亮度，托盘菜单可以快速切换预设和恢复原生显示。
 
-**Windows 11 x64**　·　**[下载最新版本](../../releases/latest)**　·　[使用说明](使用说明.md)　·　[从源码构建](src/README.md)
+**Windows 11 x64**　·　**[下载最新版本](https://github.com/x1786135016-alt/ZAOSHU-/releases/latest)**　·　[使用说明](LightstepHDR/使用说明.md)　·　[从源码构建](LightstepHDR/src/README.md)
 
-![光阶 HDR 中文控制面板及曲线预览](src/preview.png)
+![光阶 HDR 中文控制面板及曲线预览](LightstepHDR/src/preview.png)
 
 ## 快速开始
 
-1. 在 Releases 的 Assets 中下载 `LightstepHDR.exe`。程序可单独运行，无需安装。可用同页的 `SHA256SUMS.txt` 核对下载文件。
+1. 打开 [最新发行版](https://github.com/x1786135016-alt/ZAOSHU-/releases/latest)，展开 **Assets**。只想使用软件，下载 `LightstepHDR-1.1.0-win-x64.zip`。想同时获取程序和源码，下载 `LightstepHDR-1.1.0-win-x64-with-source.zip`。任选一个即可。可用同页的 `SHA256SUMS.txt` 核对 ZIP 的 SHA-256 值，核对后解压。
 2. 退出其他桌面 Gamma 校正工具和 Browser Gamma Fix，在 Windows 显示设置中开启 HDR。
-3. 打开程序并确认管理员权限。第一次使用建议从 **Gamma 2.2** 和 **亮度跟随系统** 开始。需要同步 Chrome 时，确认 **同步 Google Chrome** 已打开。
+3. 在解压后的文件夹中双击 `LightstepHDR.exe`，按 Windows 提示确认管理员权限，无需安装。第一次使用建议从 **Gamma 2.2** 和 **亮度跟随系统** 开始。需要同步 Chrome 时，确认 **同步 Google Chrome** 已打开。
 4. 保存正在进行的工作，再点击 **应用校正**。切换时桌面窗口管理器可能重新启动，屏幕会短暂变黑。
 5. 关闭窗口可收至托盘。需要撤销时，在托盘菜单选择 **恢复原生并退出**。直接退出可能保留已应用的效果。
 
@@ -52,4 +53,4 @@
 - [Fuck sRGB v1.2.0](https://github.com/HiBluey/Fuck-sRGB/tree/v1.2.0) 提供桌面着色器校验、应用和浏览器同步功能。
 - Chrome 校正数据基于 [Browser Gamma Fix v0.9.2](https://github.com/mrsaliericz/browser-gamma-fix/tree/v0.9.2) 的只读分析结果。
 
-上游版权声明与第三方许可见 [NOTICE.txt](src/NOTICE.txt)。
+上游版权声明与第三方许可见 [NOTICE.txt](LightstepHDR/src/NOTICE.txt)。
