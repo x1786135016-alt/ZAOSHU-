@@ -1,4 +1,5 @@
-# ZAOSHU-在 Windows 11 开启 HDR 后，调整桌面上 SDR 内容的 Gamma 曲线和参考白亮度。中文面板可以对比不同曲线在同一灰阶下的相对亮度，托盘菜单可以快速切换预设和恢复原生显示。
+#光阶 HDR · LightstepHDR
+在 Windows 11 开启 HDR 后，调整桌面上 SDR 内容的 Gamma 曲线和参考白亮度。中文面板可以对比不同曲线在同一灰阶下的相对亮度，托盘菜单可以快速切换预设和恢复原生显示。
 
 **Windows 11 x64**　·　**[下载最新版本](../../releases/latest)**　·　[使用说明](使用说明.md)　·　[从源码构建](src/README.md)
 
